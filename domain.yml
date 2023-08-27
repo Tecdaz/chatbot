@@ -1,34 +1,45 @@
 version: "3.1"
 
+entities:
+  - producto
+
+slots:
+  nombre_producto:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: producto
+        intent: comprar
+
 intents:
-  - greet
-  - goodbye
-  - affirm
-  - deny
-  - mood_great
-  - mood_unhappy
+  - saludo
+  - despedida
+  - afirmacion
+  - negacion
+  - alegre
+  - triste
   - bot_challenge
+  - comprar
 
 responses:
-  utter_greet:
-  - text: "Hey! How are you?"
+    utter_saludar:
+    - text: "Hola, ¿en que puedo ayudarte?"
+    utter_despedida:
+    - text: "Hasta luego, fue un placer ayudarte"
+    utter_alegre:
+    - text: "Me alegra que estes bien"
+    utter_triste:
+    - text: "Espero que te sientas mejor pronto"
+    utter_iamabot:
+    - text: "Soy un bot, creado por el equipo de Rasa"
+    utter_comprar:
+    - text: "¿Que producto te gustaria comprar?"
 
-  utter_cheer_up:
-  - text: "Here is something to cheer you up:"
-    image: "https://i.imgur.com/nGF1K8f.jpg"
-
-  utter_did_that_help:
-  - text: "Did that help you?"
-
-  utter_happy:
-  - text: "Great, carry on!"
-
-  utter_goodbye:
-  - text: "Bye"
-
-  utter_iamabot:
-  - text: "I am a bot, powered by Rasa."
+actions:
+  - action_hello_world
 
 session_config:
   session_expiration_time: 60
   carry_over_slots_to_new_session: true
+

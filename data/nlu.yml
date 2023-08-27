@@ -1,91 +1,142 @@
 version: "3.1"
 
 nlu:
-- intent: greet
-  examples: |
-    - hey
-    - hello
-    - hi
-    - hello there
-    - good morning
-    - good evening
-    - moin
-    - hey there
-    - let's go
-    - hey dude
-    - goodmorning
-    - goodevening
-    - good afternoon
+  - intent: saludo
+    examples: |
+      - hola
+      - buenas
+      - buenas tardes
+      - buenas noches
+      - buenos dias
+      - que tal
+      - como estas
+      - como te va
+      - como va todo
+      - que hay
+      - que pasa
+      - que tal estas
+      - que tal te va
+      - que tal va todo
+      - que hay de nuevo
 
-- intent: goodbye
-  examples: |
-    - cu
-    - good by
-    - cee you later
-    - good night
-    - bye
-    - goodbye
-    - have a nice day
-    - see you around
-    - bye bye
-    - see you later
+  - intent: despedida
+    examples: |
+      - adios
+      - hasta luego
+      - hasta pronto
+      - hasta mañana
+      - hasta la proxima
+      - nos vemos
+      - nos vemos luego
+      - nos vemos pronto
+      - nos vemos mañana
+      - nos vemos la proxima
+      - chao
+      - chau
+      - bye
+      - bye bye
+      - hasta pronto
+      - hasta la proxima
+      - hasta mañana
 
-- intent: affirm
-  examples: |
-    - yes
-    - y
-    - indeed
-    - of course
-    - that sounds good
-    - correct
 
-- intent: deny
-  examples: |
-    - no
-    - n
-    - never
-    - I don't think so
-    - don't like that
-    - no way
-    - not really
 
-- intent: mood_great
-  examples: |
-    - perfect
-    - great
-    - amazing
-    - feeling like a king
-    - wonderful
-    - I am feeling very good
-    - I am great
-    - I am amazing
-    - I am going to save the world
-    - super stoked
-    - extremely good
-    - so so perfect
-    - so good
-    - so perfect
 
-- intent: mood_unhappy
-  examples: |
-    - my day was horrible
-    - I am sad
-    - I don't feel very well
-    - I am disappointed
-    - super sad
-    - I'm so sad
-    - sad
-    - very sad
-    - unhappy
-    - not good
-    - not very good
-    - extremly sad
-    - so saad
-    - so sad
+  - intent: afirmacion
+    examples: |
+      - si
+      - claro
+      - por supuesto
+      - por supuesto que si
+      - si, claro
+      - si, por supuesto
+      - si, por supuesto que si
+      - claro que si
+      - claro que si, por supuesto
+      - claro que si, por supuesto que si
+      - por supuesto que si, claro
+      - por supuesto que si, claro que si
 
-- intent: bot_challenge
-  examples: |
-    - are you a bot?
-    - are you a human?
-    - am I talking to a bot?
-    - am I talking to a human?
+
+  - intent: negacion
+    examples: |
+      - no
+      - no, gracias
+      - no, gracias por ahora
+      - no, gracias por la oferta
+      - no, gracias por la oferta pero no
+      - no, gracias por la oferta pero no, gracias
+
+  - intent: alegre
+    examples: |
+      - estoy muy bien
+      - estoy genial
+      - estoy muy bien, gracias
+      - estoy genial, gracias
+      - estoy muy bien, gracias por preguntar
+      - estoy genial, gracias por preguntar
+      - genial
+      - muy bien
+      - increible
+      - asombroso
+      - excelente
+      - perfecto
+      - maravilloso
+      - fabuloso
+      - estupendo
+      - estupendo, gracias
+      
+
+
+
+  - intent: triste
+    examples: |
+      - estoy triste
+      - estoy deprimido
+      - estoy deprimida
+      - estoy muy triste
+      - estoy muy deprimido
+      - no me importa
+      - no me importa en absoluto
+      - no me importa nada
+      - no estoy bien
+      - no estoy muy bien
+      - estoy mal
+      - estoy muy mal
+
+      
+
+  - intent: bot_challenge
+    examples: |
+      - eres un bot?
+      - eres un robot?
+      - eres un humano?
+      - eres una persona?
+      - eres una maquina?
+      - eres un programa?
+      - eres un ser humano?
+      - eres un ser vivo?
+      - eres un ser?
+      - eres un ente?
+      - eres un ente vivo?
+      - eres un ente inteligente?
+      - eres un ente inteligente vivo?
+
+  - intent: comprar
+    examples: |
+      - quiero comprar
+      - quiero comprar un [nombre_producto](producto)
+      - quiero comprar un producto en especifico
+      - quiero comprar un producto en especifico que vi en la pagina
+      - quiero comprar un producto en especifico que vi en la pagina web
+      - vi un producto que me intereso
+      - vi un producto que me intereso en la pagina
+      - vi un producto que me intereso en la pagina web
+      - vi un producto que me intereso en la pagina de la tienda
+      - vi un producto que me intereso en la pagina web de la tienda
+      
+      
+        
+        
+        
+

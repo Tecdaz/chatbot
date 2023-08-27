@@ -2,12 +2,12 @@ version: "3.1"
 
 rules:
 
-- rule: Say goodbye anytime the user says goodbye
+- rule: Despedirse cada que el usuario se despida
   steps:
-  - intent: goodbye
-  - action: utter_goodbye
+  - intent: despedida
+  - action: utter_despedida
 
-- rule: Say 'I am a bot' anytime the user challenges
+- rule: Decir que es un bot cuando el usuario lo pregunte
   steps:
   - intent: bot_challenge
   - action: utter_iamabot
