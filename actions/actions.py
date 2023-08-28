@@ -11,7 +11,7 @@ class ActionHelloWorld(Action):
     def run(self, dispatcher: CollectingDispatcher,
             tracker: Tracker,
             domain: Dict[Text, Any]) -> List[Dict[Text, Any]]:
-
-        dispatcher.utter_message(text="Hello World!")
+        print(tracker.latest_message.get("entities"))
+        dispatcher.utter_message("holla mundo")
 
         return []
