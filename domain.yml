@@ -10,7 +10,6 @@ slots:
     mappings:
       - type: from_entity
         entity: producto
-        intent: comprar
 
 intents:
   - saludo

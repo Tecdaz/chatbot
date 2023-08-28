@@ -126,9 +126,6 @@ nlu:
     examples: |
       - quiero comprar
       - quiero comprar un [nombre_producto](producto)
-      - quiero comprar un producto en especifico
-      - quiero comprar un producto en especifico que vi en la pagina
-      - quiero comprar un producto en especifico que vi en la pagina web
       - vi un producto que me intereso
       - vi un producto que me intereso en la pagina
       - vi un producto que me intereso en la pagina web
