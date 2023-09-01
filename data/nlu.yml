@@ -1,137 +1,163 @@
 version: "3.1"
 
 nlu:
-  - intent: saludo
-    examples: |
-      - hola
-      - buenas
-      - buenas tardes
-      - buenas noches
-      - buenos dias
-      - que tal
-      - como estas
-      - como te va
-      - como va todo
-      - que hay
-      - que pasa
-      - que tal estas
-      - que tal te va
-      - que tal va todo
-      - que hay de nuevo
-
-  - intent: despedida
-    examples: |
-      - adios
-      - hasta luego
-      - hasta pronto
-      - hasta mañana
-      - hasta la proxima
-      - nos vemos
-      - nos vemos luego
-      - nos vemos pronto
-      - nos vemos mañana
-      - nos vemos la proxima
-      - chao
-      - chau
-      - bye
-      - bye bye
-      - hasta pronto
-      - hasta la proxima
-      - hasta mañana
-
-
+- lookup: producto
+  examples: |
+    - producto
+    - bolso
+    - pantalon
+    - remera
+    - campera
+    - camisa
+    - vestido
+    - zapatos
+    - zapatillas
+    - botas
+    - sandalias
+    - cartera
+    - billetera
+    - mochila
+    - bufanda
+    - guantes
+    - gorro
+    - sombrero
+    - medias
+    - calzoncillos
+    - calzon
+    - corpiño
+    - bombacha
+    - pijama
+    - camison
+    - short
+    - traje de baño
+    - bikini
+    - traje de baño
+    - anteojos
+    - lentes
+    - reloj
+    - pulsera
+    - collar
+    - anillo
 
 
-  - intent: afirmacion
-    examples: |
-      - si
-      - claro
-      - por supuesto
-      - por supuesto que si
-      - si, claro
-      - si, por supuesto
-      - si, por supuesto que si
-      - claro que si
-      - claro que si, por supuesto
-      - claro que si, por supuesto que si
-      - por supuesto que si, claro
-      - por supuesto que si, claro que si
+- intent: saludo
+  examples: |
+    - hola
+    - buenas
+    - buenas tardes
+    - buenas noches
+    - buenos dias
+    - que tal
+    - como estas
+    - como te va
+    - como va todo
+    - que hay
+    - que pasa
+    - que tal estas
+    - que tal te va
+    - que tal va todo
+    - que hay de nuevo
 
+- intent: despedida
+  examples: |
+    - adios
+    - hasta luego
+    - hasta pronto
+    - hasta mañana
+    - hasta la proxima
+    - nos vemos
+    - nos vemos luego
+    - nos vemos pronto
+    - nos vemos mañana
+    - nos vemos la proxima
+    - chao
+    - chau
+    - bye
+    - bye bye
+    - hasta pronto
+    - hasta la proxima
+    - hasta mañana
 
-  - intent: negacion
-    examples: |
-      - no
-      - no, gracias
-      - no, gracias por ahora
-      - no, gracias por la oferta
-      - no, gracias por la oferta pero no
-      - no, gracias por la oferta pero no, gracias
+- intent: afirmacion
+  examples: |
+    - si
+    - claro
+    - por supuesto
+    - por supuesto que si
+    - si, claro
+    - si, por supuesto
+    - si, por supuesto que si
+    - claro que si
+    - claro que si, por supuesto
+    - claro que si, por supuesto que si
+    - por supuesto que si, claro
+    - por supuesto que si, claro que si
 
-  - intent: alegre
-    examples: |
-      - estoy muy bien
-      - estoy genial
-      - estoy muy bien, gracias
-      - estoy genial, gracias
-      - estoy muy bien, gracias por preguntar
-      - estoy genial, gracias por preguntar
-      - genial
-      - muy bien
-      - increible
-      - asombroso
-      - excelente
-      - perfecto
-      - maravilloso
-      - fabuloso
-      - estupendo
-      - estupendo, gracias
-      
+- intent: negacion
+  examples: |
+    - no
+    - no, gracias
+    - no, gracias por ahora
+    - no, gracias por la oferta
+    - no, gracias por la oferta pero no
+    - no, gracias por la oferta pero no, gracias
 
+- intent: alegre
+  examples: |
+    - estoy muy bien
+    - estoy genial
+    - estoy muy bien, gracias
+    - estoy genial, gracias
+    - estoy muy bien, gracias por preguntar
+    - estoy genial, gracias por preguntar
+    - genial
+    - muy bien
+    - increible
+    - asombroso
+    - excelente
+    - perfecto
+    - maravilloso
+    - fabuloso
+    - estupendo
+    - estupendo, gracias
+    
+- intent: triste
+  examples: |
+    - estoy triste
+    - estoy deprimido
+    - estoy deprimida
+    - estoy muy triste
+    - estoy muy deprimido
+    - no me importa
+    - no me importa en absoluto
+    - no me importa nada
+    - no estoy bien
+    - no estoy muy bien
+    - estoy mal
+    - estoy muy mal
 
+- intent: bot_challenge
+  examples: |
+    - eres un bot?
+    - eres un robot?
+    - eres un humano?
+    - eres una persona?
+    - eres una maquina?
+    - eres un programa?
+    - eres un ser humano?
+    - eres un ser vivo?
+    - eres un ser?
+    - eres un ente?
+    - eres un ente vivo?
+    - eres un ente inteligente?
+    - eres un ente inteligente vivo?
 
-  - intent: triste
-    examples: |
-      - estoy triste
-      - estoy deprimido
-      - estoy deprimida
-      - estoy muy triste
-      - estoy muy deprimido
-      - no me importa
-      - no me importa en absoluto
-      - no me importa nada
-      - no estoy bien
-      - no estoy muy bien
-      - estoy mal
-      - estoy muy mal
-
-      
-
-  - intent: bot_challenge
-    examples: |
-      - eres un bot?
-      - eres un robot?
-      - eres un humano?
-      - eres una persona?
-      - eres una maquina?
-      - eres un programa?
-      - eres un ser humano?
-      - eres un ser vivo?
-      - eres un ser?
-      - eres un ente?
-      - eres un ente vivo?
-      - eres un ente inteligente?
-      - eres un ente inteligente vivo?
-
-  - intent: comprar
-    examples: |
-      - quiero comprar
-      - quiero comprar un [bolso](producto)
-      - vi un producto que me intereso
-      - vi un producto que me intereso en la pagina
-      - vi un producto que me intereso en la pagina web
-      - vi un producto que me intereso en la pagina de la tienda
-      - vi un producto que me intereso en la pagina web de la tienda
-      
+- intent: comprar_producto_moda
+  examples: |
+    - quiero comprar un [bolso](producto)
+    - vi un [pantalon](producto) que me intereso
+    - vi una [remera](producto) intereso en la pagina
+    - tienes stock de [campera](producto)
       
         
         
