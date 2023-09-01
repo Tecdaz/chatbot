@@ -19,7 +19,7 @@ intents:
   - alegre
   - triste
   - bot_challenge
-  - comprar
+  - comprar_producto_moda
 
 responses:
     utter_saludar:
