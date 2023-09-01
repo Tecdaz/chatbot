@@ -12,6 +12,7 @@ class ActionHelloWorld(Action):
             tracker: Tracker,
             domain: Dict[Text, Any]) -> List[Dict[Text, Any]]:
         print(tracker.latest_message.get("entities"))
-        dispatcher.utter_message("holla mundo")
+        producto = tracker.get_slot("nombre_producto")
+        dispatcher.utter_message(text=f"Usted quiere comprar un {producto}")
 
         return []

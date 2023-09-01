@@ -125,7 +125,7 @@ nlu:
   - intent: comprar
     examples: |
       - quiero comprar
-      - quiero comprar un [nombre_producto](producto)
+      - quiero comprar un [bolso](producto)
       - vi un producto que me intereso
       - vi un producto que me intereso en la pagina
       - vi un producto que me intereso en la pagina web
