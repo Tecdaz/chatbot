@@ -1,7 +1,7 @@
 version: "3.1"
 
 entities:
-  - producto
+  - producto_moda
 
 slots:
   nombre_producto:

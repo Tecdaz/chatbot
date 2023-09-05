@@ -1,0 +1,41 @@
+version: "3.1"
+
+nlu:
+- lookup: producto_moda
+  examples: |
+    - producto
+    - bolso
+    - pantalon
+    - remera
+    - campera
+    - camisa
+    - vestido
+    - zapatos
+    - zapatillas
+    - botas
+    - sandalias
+    - cartera
+    - billetera
+    - mochila
+    - bufanda
+    - guantes
+    - gorro
+    - sombrero
+    - medias
+    - calzoncillos
+    - calzon
+    - corpiño
+    - bombacha
+    - pijama
+    - camison
+    - short
+    - traje de baño
+    - bikini
+    - traje de baño
+    - anteojos
+    - lentes
+    - reloj
+    - pulsera
+    - collar
+    - anillo
+
