@@ -1,5 +1,6 @@
 import csv
 
+
 def run():
 	f = open('../data/lookups/productos.yml', 'w')
 	f.write('version: "3.1"\n')
@@ -14,6 +15,7 @@ def run():
 				f.write(f'    - {row["nombre"]}\n')
 
 	f.close()
+
 
 if __name__ == '__main__':
 	run()
