@@ -1,7 +1,7 @@
 version: "3.1"
 
 entities:
-  - producto_moda
+  - producto
 
 slots:
   nombre_producto:
@@ -19,7 +19,7 @@ intents:
   - alegre
   - triste
   - bot_challenge
-  - comprar_producto_moda
+  - comprar_producto
 
 responses:
     utter_saludar:
@@ -36,7 +36,7 @@ responses:
     - text: "¿Que producto te gustaria comprar?"
 
 actions:
-  - action_hello_world
+  - action_que_quiere_comprar
 
 session_config:
   session_expiration_time: 60

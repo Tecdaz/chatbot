@@ -113,9 +113,9 @@ nlu:
     - eres un ente inteligente?
     - eres un ente inteligente vivo?
 
-- intent: comprar_producto_moda
+- intent: comprar_producto
   examples: |
-    - quiero comprar un [bolso](producto_moda)
-    - vi un [pantalon](producto_moda) que me intereso
-    - vi una [remera](producto_moda) intereso en la pagina
-    - tienes stock de [campera](producto_moda)
+    - quiero comprar un [bolso](producto)
+    - vi un [pantalon](producto) que me intereso
+    - vi una [remera](producto) intereso en la pagina
+    - tienes stock de [campera](producto)

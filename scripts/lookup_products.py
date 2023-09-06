@@ -10,7 +10,7 @@ def run():
 	with(open('../data/productos.csv', 'r')) as csv_file:
 		reader = csv.DictReader(csv_file)
 		for row in reader:
-			if not ((row['nombre'] == '') or ('Otros' in row['nombre'])):
+			if not ((row['nombre'] == '') or ('otros' in row['nombre'])):
 				f.write(f'    - {row["nombre"]}\n')
 
 	f.close()

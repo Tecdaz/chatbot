@@ -8,7 +8,7 @@ stories:
   - action: utter_saludar
   - intent: alegre
   - action: utter_alegre
-  - intent: comprar_producto_moda
-  - action: action_hello_world
+  - intent: comprar_producto
+  - action: action_que_quiere_comprar
 
 

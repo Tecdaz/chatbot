@@ -13,7 +13,7 @@ def generate_csv():
 
 def normalize_text(text):
 	text = text.replace(',', '')
-	return text
+	return text.lower()
 
 
 def parse_home(url):
@@ -49,24 +49,32 @@ def parse_home(url):
 
 #Agrega un producto por cada subcategoria
 			if len(sub_category_name) > 0:
-				producto['nombre']= sub_category_name[0]
+				producto['nombre']= normalize_text(sub_category_name[0])
+				producto['subcategoria'] = normalize_text(sub_category_name[0])
 			else:
 				producto['nombre'] = ''
-			producto['subcategoria'] = sub_category_name
+				producto['subcategoria'] = ''
 			producto['subcategoria link'] = sub_category_link
-			producto['categoria principal'] = main_category_name
+			producto['categoria principal'] = normalize_text(main_category_name)
 			producto['categoria principal link'] = main_category_link
 			writer.writerow(producto)
 
 #Agrega cada producto de la subcategoria
 			for product_name in product_names:
-				producto['nombre'] = normalize_text(product_name)
-				producto['subcategoria'] = [normalize_text(name) for name in sub_category_name]
-				producto['subcategoria link'] = sub_category_link
-				producto['categoria principal'] = normalize_text(main_category_name)
-				producto['categoria principal link'] = main_category_link
-				writer.writerow(producto)
-				print(producto)
+				nombre = normalize_text(product_name)
+				nombres = nombre.split(' y ')
+				for nombre_lista in nombres:
+					producto['nombre'] = nombre_lista
+					lista_subcategoria = [normalize_text(name) for name in sub_category_name]
+					if len(lista_subcategoria) > 0:
+						producto['subcategoria'] = lista_subcategoria[0]
+					else:
+						producto['subcategoria'] = ''
+					producto['subcategoria link'] = sub_category_link
+					producto['categoria principal'] = normalize_text(main_category_name)
+					producto['categoria principal link'] = main_category_link
+					writer.writerow(producto)
+					print(producto)
 	f.close()
 
 def run():
