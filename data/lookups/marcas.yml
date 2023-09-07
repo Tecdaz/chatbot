@@ -1,0 +1,109 @@
+version: "3.1"
+nlu:
+- lookup: marca
+  examples: |
+    - zara
+    - telefónica
+    - renault
+    - bbva
+    - santander
+    - iberdrola
+    - el corte inglés
+    - repsol
+    - seat
+    - mercadona
+    - inditex
+    - mango
+    - caixabank
+    - mapfre
+    - gas natural fenosa
+    - endesa
+    - adidas
+    - nike
+    - coca-cola
+    - pepsi
+    - apple
+    - microsoft
+    - google
+    - amazon
+    - samsung
+    - sony
+    - loréal
+    - nestlé
+    - lidl
+    - carrefour
+    - danone
+    - hp
+    - coca-cola
+    - pfizer
+    - ford
+    - toyota
+    - honda
+    - bmw
+    - mercedes-benz
+    - audi
+    - volkswagen
+    - ferrari
+    - lamborghini
+    - porsche
+    - rolls-royce
+    - bentley
+    - louis vuitton
+    - gucci
+    - prada
+    - chanel
+    - dior
+    - calvin klein
+    - h&m
+    - zara
+    - mango
+    - bershka
+    - pull&bear
+    - stradivarius
+    - massimo dutti
+    - desigual
+    - mango
+    - camper
+    - reebok
+    - puma
+    - converse
+    - new balance
+    - timberland
+    - levi’s
+    - wrangler
+    - diesel
+    - guess
+    - armani
+    - ralph lauren
+    - tommy hilfiger
+    - ray-ban
+    - oakley
+    - gucci
+    - versace
+    - prada
+    - adolfo domínguez
+    - loewe
+    - custo barcelona
+    - agatha ruiz de la prada
+    - tous
+    - pandora
+    - swatch
+    - rolex
+    - casio
+    - tag heuer
+    - omega
+    - montblanc
+    - parker
+    - bic
+    - samsung
+    - lg
+    - sony
+    - philips
+    - panasonic
+    - siemens
+    - bosch
+    - hp
+    - dell
+    - lenovo
+    - acer
+    - asus

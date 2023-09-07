@@ -2,371 +2,371 @@ version: "3.1"
 nlu:
 - lookup: categoria
   examples: |
-    - suplementos y shakers
     - accesorios de auto y camioneta
-    - repuestos para tv
-    - telefonía ip
-    - insumos ganaderos
-    - suplementos alimenticios
-    - almacén
-    - artes marciales y boxeo
-    - tuning
-    - embalaje y logística
-    - acc. para motos y cuatriciclos
-    - bazar y cocina
-    - teclados y pianos
-    - vehículos de juguete
-    - equipamiento médico
-    - iluminación para el hogar
-    - partituras y letras
-    - pantalones
-    - lectores y scanners
-    - frescos
-    - accesorios para celulares
-    - manicuría y pedicuría
-    - repuestos de línea pesada
-    - motos
-    - consolas y videojuegos
-    - esqui y snowboard
-    - protección de cultivos
-    - software
-    - repuestos autos y camionetas
-    - otras categorías
-    - antigüedades
-    - depilación
-    - libros físicos
-    - higiene y cuidado del bebé
-    - ciclismo
-    - cámaras y accesorios
-    - herramientas para vehículos
-    - artefactos de cuidado personal
-    - navegadores gps para vehículos
-    - camas colchones y accesorios
-    - electrodomésticos y aires ac.
-    - entradas para eventos
-    - revistas
-    - repuestos motos y cuatriciclos
-    - insumos agrícolas
-    - repuestos de celulares
-    - maquinarias para construcción
-    - aberturas
-    - energia renovable
-    - repuestos maquinaria agrícola
-    - montañismo y trekking
-    - wakeboard y esqui acuático
-    - ácido clorhídrico
-    - relojes
-    - canoas kayaks e inflables
-    - tarifadores y cabinas
-    - componentes de pc
-    - cuidado de la salud
-    - mesas y sillas para niños
-    - cables y hubs usb
-    - almacenaje
-    - jardin y aire libre
-    - pinturería
-    - agricultura de precisión
-    - reptiles y anfibios
-    - textil y calzado
-    - repuestos para cámaras
-    - comida para bebés
-    - accesorios para tv
-    - bebés
-    - aves
-    - repuestos náuticos
-    - audio para vehículos
-    - lentes y filtros
-    - servicios
-    - construcción
-    - calzado
-    - fitness y musculación
-    - laptops y accesorios
-    - monedas y billetes
-    - juguetes de bromas
-    - softball y beisbol
-    - baños
-    - apicultura
-    - natación
-    - impresión
-    - movilidad
-    - juguetes antiestrés e ingenio
-    - muebles para el hogar
-    - generadores de energía
-    - deportes y fitness
-    - cámaras
-    - fundas y bolsos
-    - espejos venecitas
-    - andadores y vehículos de bebés
-    - drones y accesorios
-    - peluches
-    - tratamientos de belleza
-    - gatos
-    - publicidad y promoción
-    - televisores
-    - contenido deportivo
-    - propina
-    - trajes
-    - bermudas y shorts
-    - mercería
-    - muñecos y muñecas
-    - joyas y relojes
-    - plomería
-    - herramientas eléctricas
-    - recitales
-    - posters
-    - exposiciones
-    - fútbol
-    - series y tv shows online
-    - librería
-    - animales
-    - flippers y arcade
-    - consolas
-    - juegos y juguetes
-    - herramientas neumáticas
-    - peloteros y castillos
-    - espuma serpentina y confeti
-    - estabilizadores y ups
-    - jaulas para mascotas
-    - repuestos para consolas
-    - masajes
-    - conectividad y redes
-    - pisos y revestimientos
-    - perros
-    - lentes de realidad virtual
-    - patín y skateboard
-    - filmadoras y cámaras de acción
-    - series de tv
-    - video
-    - plumas y lapiceras de lujo
     - blusas
-    - accesorios para consolas
-    - ropa deportiva
-    - arte librería y mercería
-    - exhibidores y joyeros
-    - invitaciones y tarjetas
-    - kits imprimibles para fiestas
-    - adornos y decoración del hogar
-    - abrigos
-    - lavado
-    - animales y mascotas
-    - antigüedades y colecciones
-    - windsurf
-    - micrófonos y amplificadores
-    - equitación y polo
-    - camisas
-    - props para photo booths
-    - pc de escritorio
-    - dispensadores y purificadores
-    - voley
-    - paseo del bebé
-    - accesorios para pc gaming
-    - teatro
-    - videos de recetas y diy
-    - seguridad para bebés
-    - seguridad vehicular
-    - mobiliario para cocinas
-    - salud del bebé
-    - equipamiento para comercios
-    - remeras musculosas y chombas
-    - limpieza de vehículos
-    - cuarto del bebé
-    - lactancia y alimentación
-    - tenis padel y squash
-    - monitores y accesorios
-    - equipamiento para oficinas
-    - accesorios para cosplay
-    - hobbies
-    - fertilizantes
-    - decoración para fiestas
-    - pilas y cargadores
-    - herramientas manuales
-    - correas para mascotas
-    - cursos
-    - fútbol americano
-    - organización para el hogar
-    - ropa y calzado para bebés
-    - celulares y teléfonos
-    - juguetes para bebés
-    - descartables para fiestas
-    - hockey
-    - seguridad para el hogar
-    - accesorios de antiestática
-    - eventos deportivos
-    - kitesurf
-    - accesorios para línea pesada
-    - tiro deportivo
-    - artículos de bebés para baño
-    - esoterismo
-    - smartwatches y accesorios
-    - camping caza y pesca
-    - farmacia
-    - gastronomía y hotelería
-    - caballos
-    - slackline
-    - ortopedia
-    - herramientas de trabajo
-    - equipos de dj y accesorios
-    - industrias y oficinas
-    - insectos
-    - belleza y cuidado personal
-    - artículos de peluquería
-    - perfumes y fragancias
-    - inmuebles
-    - seguridad laboral
-    - accesorios de construcción
-    - kéfir
-    - paintball
-    - lotes de ropa
-    - instrumentos musicales
-    - salud y equipamiento médico
-    - joyas y bijouterie
-    - celulares y smartphones
-    - gift cards
-    - libros revistas y comics
-    - arquitectura y diseño
-    - lubricantes y fluidos
-    - pequeños electrodomésticos
-    - barbería
-    - almacenamiento
-    - peliculas online
-    - armas y lanzadores de juguete
-    - bebidas
-    - golf
-    - palms y handhelds
-    - kits de criminalística
-    - licencias para taxis
-    - videojuegos
-    - accesorios para herramientas
-    - chupetes y mordillos
-    - indumentaria laboral y escolar
-    - refrigeración
-    - rugby
-    - bádminton
-    - computación
-    - componentes electrónicos
-    - conejos
-    - pilates y yoga
-    - instrumentos ópticos
-    - artefactos para el cabello
-    - buceo
-    - hogar muebles y jardín
-    - servicio programado
-    - parapente
-    - herramientas para jardín
-    - souvenirs
-    - comida preparada
-    - gráfica e impresión
-    - terapias alternativas
-    - herramientas industriales
-    - repuestos para relojes
-    - trajes de baño
-    - entradas de colección
-    - herramientas
-    - piedras preciosas
-    - enteritos
-    - surf y bodyboard
-    - baños y sanitarios
-    - coberturas extendidas
-    - accesorios náuticos
-    - otras entradas
-    - calzas
-    - patines y patinetas
-    - música películas y series
-    - películas
-    - kimonos
-    - alimentos y bebidas
-    - cajas y organizadores
-    - esgrima
-    - testers y equipos de medición
     - llantas y accesorios
-    - insumos para joyería
-    - climatización
-    - corralitos
-    - baterías y percusión
-    - roedores
-    - cuidado del hogar y lavandería
-    - filatelia
-    - limpieza y cuidado de pcs
-    - telefonía fija e inalámbrica
-    - esculturas
-    - cuidado del cabello
-    - peces
-    - vehículos montables para niños
-    - cotillón
-    - tags para el pago de peajes
-    - eventos a beneficio
-    - ropa y accesorios
-    - performance
-    - parlantes y bafles
-    - criptomonedas
-    - neumáticos
-    - catálogos
-    - arte y manualidades
-    - casas y carpas para niños
-    - militaría y afines
-    - infraestructura rural
     - media streaming
-    - agro
-    - materiales de obra
-    - accesorios para audio y video
-    - básquet
-    - títeres y marionetas
-    - juegos de agua y playa
-    - polleras
-    - accesorios de moda
-    - controles remotos
-    - zapatillas
-    - juegos de plaza y aire libre
-    - cocción
-    - electrónicos para niños
-    - música
-    - instrumentos de cuerdas
-    - juegos de salón
-    - álbumes y portarretratos
-    - gnc
-    - souvenirs cotillón y fiestas
-    - pulsómetros y cronómetros
-    - insumos para tatuajes
-    - revelado y laboratorio
-    - juguetes de oficios
-    - ebooks
-    - estudio de grabación
-    - monopatines y scooters
-    - cuidado de la piel
-    - accesorios para vehículos
-    - instrumentos de viento
-    - congelados
-    - disfraces
-    - banderas
-    - piercings
-    - textiles de hogar y decoración
-    - periféricos de pc
-    - juegos de mesa y cartas
-    - electrónica audio y video
-    - juguetes de construcción
+    - teclados y pianos
+    - limpieza de vehículos
+    - servicios
+    - mobiliario para cocinas
+    - cámaras y accesorios
     - metrónomos
-    - artículos de maternidad
-    - máquinas y herramientas
-    - accesorios para cámaras
-    - equipaje bolsos y carteras
-    - vestidos
-    - mangas de viento
-    - tablets y accesorios
-    - ropa interior y de dormir
-    - hornos crematorios
-    - coleccionables de deportes
-    - handies y radiofrecuencia
-    - uniformes y ropa de trabajo
-    - pedales y accesorios
-    - figuritas álbumes y cromos
-    - cables
+    - recitales
+    - accesorios de construcción
+    - conejos
+    - otras categorías
+    - cuidado de la piel
     - artículos para fumadores
-    - audio
-    - higiene personal
-    - semillas
-    - autos motos y otros
+    - armas y lanzadores de juguete
     - juegos y juguetes para bebés
-    - proyectores y pantallas
-    - handball
+    - accesorios para vehículos
+    - seguridad laboral
+    - cámaras
     - electricidad
+    - testers y equipos de medición
+    - juguetes de construcción
+    - terapias alternativas
+    - repuestos autos y camionetas
+    - baterías y percusión
+    - gift cards
+    - patín y skateboard
+    - electrónica audio y video
+    - exposiciones
+    - figuritas álbumes y cromos
+    - militaría y afines
+    - zapatillas
+    - televisores
+    - joyas y relojes
+    - accesorios para pc gaming
+    - impresión
+    - softball y beisbol
+    - acc. para motos y cuatriciclos
+    - fitness y musculación
+    - hobbies
+    - indumentaria laboral y escolar
+    - motos
+    - materiales de obra
+    - embalaje y logística
+    - esgrima
+    - trajes
+    - filatelia
+    - artes marciales y boxeo
+    - seguridad para el hogar
+    - propina
+    - hogar muebles y jardín
+    - plumas y lapiceras de lujo
+    - juguetes de oficios
+    - palms y handhelds
+    - invitaciones y tarjetas
+    - suplementos alimenticios
+    - peces
+    - banderas
+    - música películas y series
+    - artefactos para el cabello
+    - conectividad y redes
+    - patines y patinetas
+    - antigüedades
+    - slackline
+    - surf y bodyboard
+    - masajes
+    - gatos
+    - accesorios para audio y video
+    - generadores de energía
+    - salud del bebé
+    - revelado y laboratorio
+    - cajas y organizadores
+    - depilación
+    - herramientas eléctricas
+    - esqui y snowboard
+    - coleccionables de deportes
+    - manicuría y pedicuría
+    - gnc
+    - energia renovable
+    - camisas
+    - repuestos para relojes
+    - pulsómetros y cronómetros
+    - herramientas
+    - rugby
+    - juegos de plaza y aire libre
+    - bádminton
+    - lentes de realidad virtual
+    - exhibidores y joyeros
+    - accesorios para herramientas
+    - herramientas industriales
+    - eventos deportivos
+    - pantalones
+    - descartables para fiestas
+    - almacenaje
+    - repuestos para cámaras
+    - props para photo booths
+    - semillas
+    - ciclismo
+    - micrófonos y amplificadores
+    - posters
+    - autos motos y otros
+    - estudio de grabación
+    - barbería
+    - correas para mascotas
+    - arquitectura y diseño
+    - artefactos de cuidado personal
+    - calzado
+    - smartwatches y accesorios
+    - peliculas online
+    - equipamiento para oficinas
+    - decoración para fiestas
+    - ropa deportiva
+    - pilates y yoga
+    - controles remotos
+    - electrónicos para niños
+    - seguridad vehicular
+    - cocción
+    - electrodomésticos y aires ac.
+    - souvenirs
+    - equipos de dj y accesorios
+    - plomería
+    - fútbol americano
+    - aves
+    - apicultura
+    - drones y accesorios
+    - enteritos
+    - software
+    - espuma serpentina y confeti
+    - pedales y accesorios
+    - vehículos montables para niños
+    - equipamiento para comercios
+    - accesorios para cámaras
+    - pinturería
+    - pc de escritorio
+    - básquet
+    - pisos y revestimientos
+    - kits imprimibles para fiestas
+    - repuestos de celulares
+    - video
+    - equitación y polo
+    - climatización
+    - almacén
+    - accesorios para línea pesada
+    - handball
+    - industrias y oficinas
+    - cuarto del bebé
+    - hockey
+    - licencias para taxis
+    - baños y sanitarios
+    - tablets y accesorios
+    - jardin y aire libre
+    - ropa interior y de dormir
+    - uniformes y ropa de trabajo
+    - alimentos y bebidas
+    - entradas de colección
+    - insectos
+    - refrigeración
+    - protección de cultivos
+    - bebidas
+    - películas
+    - animales y mascotas
+    - kitesurf
+    - congelados
+    - organización para el hogar
+    - limpieza y cuidado de pcs
+    - libros físicos
+    - agro
+    - almacenamiento
+    - accesorios de moda
+    - accesorios para tv
+    - baños
+    - mangas de viento
+    - caballos
+    - cuidado del cabello
+    - souvenirs cotillón y fiestas
+    - deportes y fitness
+    - artículos de bebés para baño
+    - perfumes y fragancias
+    - juegos y juguetes
+    - neumáticos
+    - herramientas neumáticas
+    - vestidos
+    - insumos para tatuajes
+    - lubricantes y fluidos
+    - polleras
+    - cuidado del hogar y lavandería
+    - farmacia
+    - entradas para eventos
+    - telefonía ip
+    - lentes y filtros
+    - calzas
+    - camas colchones y accesorios
+    - filmadoras y cámaras de acción
+    - insumos ganaderos
+    - partituras y letras
+    - ebooks
+    - kéfir
+    - artículos de peluquería
+    - eventos a beneficio
+    - artículos de maternidad
+    - golf
+    - ropa y accesorios
+    - repuestos maquinaria agrícola
+    - peluches
+    - buceo
+    - teatro
+    - instrumentos musicales
+    - cursos
+    - natación
+    - equipaje bolsos y carteras
+    - joyas y bijouterie
+    - repuestos motos y cuatriciclos
+    - textil y calzado
+    - accesorios para cosplay
+    - máquinas y herramientas
+    - suplementos y shakers
+    - voley
+    - windsurf
+    - computación
+    - textiles de hogar y decoración
+    - revistas
+    - audio
+    - cables y hubs usb
+    - estabilizadores y ups
+    - tratamientos de belleza
+    - trajes de baño
+    - catálogos
+    - instrumentos ópticos
+    - arte y manualidades
+    - agricultura de precisión
+    - librería
+    - repuestos para tv
+    - canoas kayaks e inflables
+    - fundas y bolsos
+    - ácido clorhídrico
+    - monedas y billetes
+    - salud y equipamiento médico
+    - kits de criminalística
+    - títeres y marionetas
+    - chupetes y mordillos
+    - frescos
+    - infraestructura rural
+    - fertilizantes
+    - gráfica e impresión
+    - herramientas de trabajo
+    - álbumes y portarretratos
+    - kimonos
+    - esculturas
+    - cuidado de la salud
+    - reptiles y anfibios
+    - perros
+    - pilas y cargadores
+    - componentes de pc
+    - maquinarias para construcción
+    - remeras musculosas y chombas
+    - repuestos náuticos
+    - tags para el pago de peajes
+    - lectores y scanners
+    - comida preparada
+    - parlantes y bafles
+    - piercings
+    - herramientas para vehículos
+    - monopatines y scooters
+    - wakeboard y esqui acuático
+    - lotes de ropa
+    - dispensadores y purificadores
+    - accesorios para consolas
+    - montañismo y trekking
+    - tiro deportivo
+    - movilidad
+    - paintball
+    - audio para vehículos
+    - arte librería y mercería
+    - fútbol
+    - tenis padel y squash
+    - seguridad para bebés
+    - telefonía fija e inalámbrica
+    - construcción
+    - corralitos
+    - camping caza y pesca
+    - juegos de salón
+    - higiene y cuidado del bebé
+    - instrumentos de cuerdas
+    - bazar y cocina
+    - otras entradas
+    - cotillón
+    - navegadores gps para vehículos
+    - pequeños electrodomésticos
+    - ropa y calzado para bebés
+    - monitores y accesorios
+    - aberturas
+    - coberturas extendidas
+    - celulares y smartphones
+    - componentes electrónicos
+    - juguetes para bebés
+    - laptops y accesorios
+    - accesorios de antiestática
+    - libros revistas y comics
+    - consolas
+    - publicidad y promoción
+    - esoterismo
+    - criptomonedas
+    - juguetes antiestrés e ingenio
+    - herramientas manuales
+    - videojuegos
+    - tarifadores y cabinas
+    - series y tv shows online
+    - accesorios para celulares
+    - antigüedades y colecciones
+    - gastronomía y hotelería
+    - vehículos de juguete
+    - casas y carpas para niños
+    - consolas y videojuegos
+    - juguetes de bromas
+    - paseo del bebé
+    - belleza y cuidado personal
+    - accesorios náuticos
+    - inmuebles
+    - juegos de mesa y cartas
+    - mercería
+    - comida para bebés
+    - servicio programado
+    - series de tv
+    - animales
+    - espejos venecitas
+    - proyectores y pantallas
+    - muebles para el hogar
+    - repuestos para consolas
+    - repuestos de línea pesada
+    - instrumentos de viento
+    - adornos y decoración del hogar
+    - juegos de agua y playa
+    - bermudas y shorts
+    - iluminación para el hogar
+    - herramientas para jardín
+    - insumos para joyería
+    - peloteros y castillos
+    - celulares y teléfonos
+    - contenido deportivo
+    - handies y radiofrecuencia
+    - andadores y vehículos de bebés
+    - higiene personal
+    - ortopedia
+    - flippers y arcade
+    - muñecos y muñecas
     - maquillaje
+    - cables
+    - periféricos de pc
+    - abrigos
+    - música
+    - insumos agrícolas
+    - roedores
+    - parapente
+    - relojes
+    - mesas y sillas para niños
+    - videos de recetas y diy
+    - hornos crematorios
+    - lactancia y alimentación
+    - piedras preciosas
+    - disfraces
+    - equipamiento médico
+    - bebés
+    - jaulas para mascotas
+    - lavado
+    - tuning
+    - performance
