@@ -2,6 +2,9 @@ version: "3.1"
 
 entities:
   - producto
+  - categoria
+  - color
+  - marca
 
 slots:
   nombre_producto:
@@ -10,6 +13,63 @@ slots:
     mappings:
       - type: from_entity
         entity: producto
+
+  nombre_categoria:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: categoria
+
+  nombre_color:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: color
+
+  nombre_marca:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: marca
+
+  opcion_edad:
+    type: categorical
+    influence_conversation: false
+    values:
+      - niño
+      - adolecente
+      - adulto
+    mappings:
+      - type: from_text
+
+  opcion_tamanio:
+    type: categorical
+    influence_conversation: false
+    values:
+      - pequeño
+      - mediano
+      - grande
+    mappings:
+      - type: from_text
+
+  opcion_usado:
+    type: categorical
+    influence_conversation: false
+    values:
+      - nuevo
+      - usado
+    mappings:
+      - type: from_text
+
+  valor_precio:
+    type: float
+    influence_conversation: false
+    initial_value: 100000
+    mappings:
+      - type: from_text
 
 intents:
   - saludo

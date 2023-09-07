@@ -84,38 +84,22 @@ def colores():
 
 
 def tamanios():
-	f = open('../data/lookups/tamanios.yml', 'w', encoding='utf-8')
-	f.write('version: "3.1"\n')
-	f.write('nlu:\n')
-	f.write('- lookup: tamanio\n')
-	f.write('  examples: |\n')
-
 	prolog = open('../prolog/conocimiento.pl', 'a', encoding='utf-8')
 	prolog.write('%% Tamaños\n')
 
 	for tamanio in TAMANIOS:
-		f.write(f'    - {normalize_text(tamanio)}\n')
 		prolog.write(f'tamanio("{normalize_text(tamanio)}").\n')
 
-	f.close()
 	prolog.close()
 
 
 def edades():
-	f = open('../data/lookups/edades.yml', 'w', encoding='utf-8')
-	f.write('version: "3.1"\n')
-	f.write('nlu:\n')
-	f.write('- lookup: edad\n')
-	f.write('  examples: |\n')
-
 	prolog = open('../prolog/conocimiento.pl', 'a', encoding='utf-8')
 	prolog.write('%% Edades\n')
 
 	for edad in EDADES:
-		f.write(f'    - {normalize_text(edad)}\n')
 		prolog.write(f'edad("{normalize_text(edad)}").\n')
 
-	f.close()
 	prolog.close()
 
 
