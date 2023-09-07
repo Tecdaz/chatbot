@@ -157,6 +157,33 @@ def usado():
 	prolog.close()
 
 
+def producto_completo():
+	prolog = open('../prolog/conocimiento.pl', 'a', encoding='utf-8')
+	prolog.write('%% Productos completos\n')
+
+	with open('../data/productos.csv', 'r', encoding='utf-8') as csv_file:
+		reader = csv.DictReader(csv_file)
+		for row in reader:
+			if not ((row['nombre'] == '') or ('otros' in row['nombre'])):
+				categoria = row['subcategoria']
+				categoria2 = row['categoria principal']
+				if row['usado'] == 'true':
+					usado = 'usado'
+				else:
+					usado = 'nuevo'
+				precio = row['precio']
+				tamanio = row['tamaño']
+				color = row['color']
+				marca = row['marca']
+				edad = row['edad']
+
+				prolog.write(
+					f'producto("{row["nombre"]}","{categoria}",{usado},{precio},{tamanio},{color},{marca},{edad}).\n')
+				prolog.write(
+					f'producto("{row["nombre"]}","{categoria2}",{usado},{precio},{tamanio},{color},{marca},{edad}).\n')
+	prolog.close()
+
+
 def run():
 	productos()
 	categorias()
@@ -170,4 +197,4 @@ def run():
 
 
 if __name__ == '__main__':
-	run()
+	producto_completo()
