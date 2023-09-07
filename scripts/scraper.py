@@ -7,7 +7,8 @@ XPATH_CONTENEDORES = './/div[@id="react-aria-1"]//div[@class="categories__contai
 
 def generate_csv():
 	with(open('../data/productos.csv', 'w', encoding='utf-8')) as f:
-		columns = ['nombre', 'subcategoria', 'subcategoria link', 'categoria principal', 'categoria principal link']
+		columns = ['nombre', 'subcategoria', 'subcategoria link', 'categoria principal', 'categoria principal link',
+				   'usado', 'economico', 'precio', 'tamaño', 'color', 'marca', 'edad']
 		writer = csv.DictWriter(f, delimiter=',', fieldnames=columns)
 		writer.writeheader()
 
