@@ -119,3 +119,97 @@ nlu:
     - vi un [pantalon](producto) que me intereso
     - vi una [remera](producto) intereso en la pagina
     - tienes stock de [campera](producto)
+    - estoy buscando [zapatos](producto)
+    - Quiero adquirir [calzado](producto).
+    - Me gustaría comprar [pisaderas](producto).
+    - Estoy interesado en adquirir [antenas](producto).
+    - ¿Cómo puedo comprar [cables](producto)?
+    - Deseo hacer una compra de [repuestos](producto).
+    - Necesito información sobre cómo comprar [pulidoras](producto).
+    - ¿Cuál es el proceso para adquirir [selladores](producto)?
+    - ¿Puedo realizar una compra de [escapes](producto) aquí?
+    - Estoy listo para hacer un pedido de [controles](producto).
+    - ¿Cuánto cuesta [toros](producto) y cómo lo compro?
+    - Quiero agregar [plantadoras manuales](producto) a mi carrito.
+    - ¿Dónde puedo encontrar información sobre la compra de [pastas](producto)?
+
+
+- intent: buscar_categoria
+  examples: |
+    - quiero ver [accesorios de auto y camioneta](categoria)
+    - tenes [blusas](categoria)?
+    - vi [llantas y accesorios](categoria) en la pagina
+    - Estoy buscando productos en la categoría de [cámaras](categoria).
+    - Quiero explorar la sección de [electricidad](categoria).
+    - Necesito encontrar artículos en la categoría de [zapatillas](categoria).
+    - ¿Dónde puedo ver productos de [televisores](categoria)?
+    - ¿Puedes mostrarme la sección de [hobbies](categoria)?
+    - Estoy interesado en [esgrima](categoria), ¿dónde la encuentro?
+    - ¿Dónde están los productos de [seguridad para el hogar](categoria)?
+    - ¿Cómo accedo a la categoría de [impresión](categoria)?
+    - Necesito ver lo que tienen en [gatos](categoria).
+    - ¿Dónde puedo encontrar [juegos de plaza y aire libre](categoria) en esta página?
+    
+    
+
+- intent: buscar_color
+  examples: |
+   - Estoy buscando productos de color [rojo](color).
+   - Necesito encontrar artículos en [verde](color).
+   - ¿Tienen productos disponibles en color [negro](color)?
+   - Quisiera ver opciones en [violeta](color).
+   - Me gustaría filtrar por color [negro](color).
+   - ¿Puedo buscar productos por tonalidades de [gris](color)?
+   - Deseo ver artículos en la gama de [amarillo](color).
+   - ¿Tienen variedad de productos en color [blanco](color)?
+   - Estoy interesado en ver lo que tienen en color [verde](color).
+   - ¿Cómo puedo encontrar productos en color [naranja](color)?
+
+- intent: buscar_marca
+  examples: |
+    - Estoy buscando productos de la marca [zara](marca).
+    - Quiero ver lo que tienen de la marca [apple](marca).
+    - Necesito encontrar artículos de la marca [amazon](marca).
+    - ¿Tienen productos de la marca [nestlé](marca) disponibles?
+    - Me interesa comprar productos de la marca [danone](marca).
+    - ¿Puedes mostrarme lo que tienen de la marca [coca-cola](marca)?
+    - Estoy interesado en ver la selección de [ford](marca).
+    - ¿Dónde puedo encontrar productos de [honda](marca) en esta página?
+    - ¿Tienen en stock productos de la marca [danone](marca)?
+    - Quiero explorar la gama de productos de [samsung](marca) aquí.
+    - [honda](marca) es mi marca favorita, ¿tienen productos de ellos?
+    - [hp](marca)
+
+- intent: buscar_precio
+  examples: |
+   - Estoy buscando productos, pero tengo un límite de precio de [30000].
+   - Necesito encontrar artículos dentro de un rango de precio de [50000].
+   - ¿Puedes mostrarme opciones que no superen los [60000]?
+   - Quiero ver productos que se ajusten a mi presupuesto de [70000].
+   - Estoy interesado en encontrar ofertas por debajo de [80000].
+   - Solo quiero ver productos que estén dentro de mi presupuesto de [90000].
+   - ¿Puedes filtrar los resultados según un límite de precio de [10000]?
+   - Estoy buscando artículos, pero mi límite es de [100000].
+   - ¿Tienes opciones que no excedan [40000]?
+   - Quiero ver productos que estén en mi rango de precio de [20000].
+
+- intent: buscar_edad
+  examples: |
+    - Estoy buscando productos de [niño](edad).
+    - Quiero ver lo que tienen de [adulto](edad).
+    - Necesito encontrar artículos de [jovenes](edad).
+    - [niño]
+
+- intent: buscar_estado
+  examples: |
+    - Estoy buscando productos [nuevo].
+    - Quiero ver lo que tienen [usado].
+    - Necesito encontrar artículos [usado].
+    - [nuevo]
+
+- intent: buscar_tamanio
+  examples: |
+    - Estoy buscando productos [pequeño].
+    - Quiero ver lo que tienen [mediano].
+    - Necesito encontrar artículos [grande].
+    - tamaño [pequeño]

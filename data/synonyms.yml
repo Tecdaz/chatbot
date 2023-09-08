@@ -1,0 +1,63 @@
+version: "3.1"
+
+nlu:
+- synonym: un
+  examples: |
+    - una
+    - unos
+    - unas
+
+- synonym: el
+  examples: |
+    - la
+    - los
+    - las
+
+- synonym: tenes
+  examples: |
+    - tienes
+
+- synonym: niño
+  examples: |
+    - niños
+    - niñas
+    - niño
+    - niña
+
+- synonym: jovenes
+  examples: |
+    - jovenes
+    - joven
+
+- synonym: adulto
+  examples: |
+    - adultos
+    - adulto
+    - adulta
+
+- synonym: pequeño
+  examples: |
+    - pequeño
+    - pequeña
+    - pequeños
+    - pequeñas
+
+- synonym: mediano
+  examples: |
+    - mediano
+    - mediana
+    - medianos
+    - medianas
+
+- synonym: grande
+  examples: |
+    - grande
+    - grandes
+
+- synonym: usado
+  examples: |
+    - usados
+
+- synonym: nuevo
+  examples: |
+    - nuevos

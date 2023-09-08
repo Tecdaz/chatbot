@@ -40,7 +40,7 @@ slots:
     influence_conversation: false
     values:
       - niño
-      - adolecente
+      - jovenes
       - adulto
     mappings:
       - type: from_text
@@ -80,12 +80,24 @@ intents:
   - triste
   - bot_challenge
   - comprar_producto
+  - buscar_categoria
+  - buscar_color
+  - buscar_marca
+  - buscar_precio
+  - buscar_edad
+  - buscar_estado
+  - buscar_tamanio
+  - buscar_producto
 
 responses:
     utter_saludar:
     - text: "Hola, ¿en que puedo ayudarte?"
+    - text: "Hola, ¿que tal?, ¿en que puedo ayudarte?"
+    - text: "Hola, estoy para ayudarte en tu proceso de compra. ¿Que deseas comprar?"
+
     utter_despedida:
     - text: "Hasta luego, fue un placer ayudarte"
+
     utter_alegre:
     - text: "Me alegra que estes bien"
     utter_triste:
