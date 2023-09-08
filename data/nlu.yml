@@ -213,3 +213,7 @@ nlu:
     - Quiero ver lo que tienen [mediano].
     - Necesito encontrar artículos [grande].
     - tamaño [pequeño]
+
+- intent: iniciar_bot
+  examples: |
+    - /start

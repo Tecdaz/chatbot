@@ -88,6 +88,7 @@ intents:
   - buscar_estado
   - buscar_tamanio
   - buscar_producto
+  - iniciar_bot
 
 responses:
     utter_saludar:
@@ -106,9 +107,13 @@ responses:
     - text: "Soy un bot, creado por el equipo de Rasa"
     utter_comprar:
     - text: "¿Que producto te gustaria comprar?"
+    utter_presentacion_bot:
+      - text: "Bienvenido al bot en telegram :)"
 
 actions:
   - action_que_quiere_comprar
+  - action_mostrar_categorias_del_producto
+  - action_obtener_link
 
 session_config:
   session_expiration_time: 60

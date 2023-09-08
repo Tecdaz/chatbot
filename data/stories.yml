@@ -2,7 +2,7 @@ version: "3.1"
 
 stories:
 
-- story: modo amable
+- story: modo amable producto
   steps:
   - intent: saludo
   - action: utter_saludar

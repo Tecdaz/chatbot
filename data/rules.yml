@@ -2,6 +2,11 @@ version: "3.1"
 
 rules:
 
+- rule: Iniciar bot
+  steps:
+  - intent: iniciar_bot
+  - action: utter_presentacion_bot
+
 - rule: Despedirse cada que el usuario se despida
   steps:
   - intent: despedida
