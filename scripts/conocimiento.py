@@ -9,7 +9,7 @@ def productos():
 	f.write('- lookup: producto\n')
 	f.write('  examples: |\n')
 
-	prolog = open('../prolog/conocimiento.pl', 'a', encoding='utf-8')
+	prolog = open('../prolog/conocimiento.pl', 'w', encoding='utf-8')
 	prolog.write('%% Productos\n')
 	with(open('../data/productos.csv', 'r')) as csv_file:
 		reader = csv.DictReader(csv_file)
@@ -162,9 +162,9 @@ def producto_completo():
 				edad = row['edad']
 
 				prolog.write(
-					f'producto("{row["nombre"]}","{categoria}",{usado},{precio},{tamanio},{color},{marca},{edad}).\n')
+					f'producto("{row["nombre"]}","{categoria}","{usado}",{precio},"{tamanio}","{color}","{marca}","{edad}").\n')
 				prolog.write(
-					f'producto("{row["nombre"]}","{categoria2}",{usado},{precio},{tamanio},{color},{marca},{edad}).\n')
+					f'producto("{row["nombre"]}","{categoria2}","{usado}",{precio},"{tamanio}","{color}","{marca}","{edad}").\n')
 	prolog.close()
 
 
@@ -178,7 +178,7 @@ def run():
 	economico()
 	precio()
 	usado()
-
+	producto_completo()
 
 if __name__ == '__main__':
-	producto_completo()
+	run()

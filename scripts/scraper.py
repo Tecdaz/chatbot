@@ -28,7 +28,7 @@ MARCAS = (
 	'Dell', 'Lenovo', 'Acer', 'Asus'
 )
 
-EDADES = ('niño', 'adolecente', 'adulto')
+EDADES = ('niño', 'jovenes', 'adulto')
 
 ESTADOS = (True, False)
 
@@ -134,3 +134,5 @@ def run():
 
 if __name__ == '__main__':
 	run()
+
+
