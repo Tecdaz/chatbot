@@ -48,7 +48,7 @@ class ActionHelloWorld(Action):
                 for item in response:
                     dispatcher.utter_message(text=item)
             else:
-                dispatcher.utter_message(f"No encontramos es producto '{producto}' en nuestra base de datos")
+                dispatcher.utter_message(f"No encontramos es producto {producto} en nuestra base de datos")
         else:
             dispatcher.utter_message(text="No encontramos el producto que desea comprar en nuestra base de datos")
 
@@ -83,7 +83,7 @@ class ActionPreguntarPorMas(Action):
             filtros.append('Edad')
 
         response = ", ".join(filtros)
-        dispatcher.utter_message(text=f"¿Queres agregar algun filtro mas?. Puedes preguntar por {response}")
+        dispatcher.utter_message(text=f"¿Quieres agregar algo mas?. Recuerda que puedes preguntar por {response}")
 
         return []
 
@@ -105,10 +105,11 @@ class ActionBuscarCategoria(Action):
             consulta = f'buscar_categoria(Producto,Categoria,Estado,Precio,Tamanio,Color,Marca,Edad,"{categoria}")'
             response = hacer_consulta(categoria, consulta)
             if response:
+                dispatcher.utter_message(text=f"Aqui te muestro algunos productos de la categoria {categoria} que pueden interesarte")
                 for item in response:
                     dispatcher.utter_message(text=item)
             else:
-                dispatcher.utter_message(text=f"No tenemos productos de la categoria '{categoria}' en nuestra "
+                dispatcher.utter_message(text=f"No tenemos productos de la categoria {categoria} en nuestra "
                                               f"base de datos")
         else:
             dispatcher.utter_message(text="No encontramos la categoria que desea buscar en nuestra base de datos")
@@ -132,10 +133,12 @@ class ActionBuscarColor(Action):
             consulta = f'buscar_color(Producto,Categoria,Estado,Precio,Tamanio,Color,Marca,Edad,"{color}")'
             response = hacer_consulta(color, consulta)
             if response:
+                dispatcher.utter_message(text=f"Estos son los productos de color {color} que tenemos en nuestra "
+                                              f"base de datos")
                 for item in response:
                     dispatcher.utter_message(text=item)
             else:
-                dispatcher.utter_message(text=f"No tenemos productos del color '{color}' en nuestra "
+                dispatcher.utter_message(text=f"No tenemos productos del color {color} en nuestra "
                                               f"base de datos")
         else:
             dispatcher.utter_message(text="No encontramos el color que desea buscar en nuestra base de datos")
@@ -159,10 +162,12 @@ class ActionBuscarMarca(Action):
             consulta = f'buscar_marca(Producto,Categoria,Estado,Precio,Tamanio,Color,Marca,Edad,"{marca}")'
             response = hacer_consulta(marca, consulta)
             if response:
+                dispatcher.utter_message(text=f"{marca} esta 🔥 ultimamente. No te quedes por fuera y mira estos "
+                                              f"productos que tenemos para ti")
                 for item in response:
                     dispatcher.utter_message(text=item)
             else:
-                dispatcher.utter_message(text=f"No tenemos productos de la marca '{marca}' en nuestra "
+                dispatcher.utter_message(text=f"No tenemos productos de la marca {marca} en nuestra "
                                               f"base de datos")
         else:
             dispatcher.utter_message(text="No encontramos la marca que desea buscar en nuestra base de datos")
@@ -188,10 +193,12 @@ class ActionBuscarPrecio(Action):
             consulta = f'productos_con_precio_menor(Producto,Categoria,Estado,Precio,Tamanio,Color,Marca,Edad,{int(precio)}).'
             response = hacer_consulta(str(precio), consulta)
             if response:
+                dispatcher.utter_message(text=f"Buscas mejorar tu economia? Te mostramos algunos productos que "
+                                              f"pueden interesarte")
                 for item in response:
                     dispatcher.utter_message(text=item)
             else:
-                dispatcher.utter_message(text=f"No tenemos productos del color '{precio}' en nuestra "
+                dispatcher.utter_message(text=f"No tenemos productos del color {precio} en nuestra "
                                               f"base de datos")
         else:
             dispatcher.utter_message(text="No encontramos el color que desea buscar en nuestra base de datos")
@@ -215,10 +222,12 @@ class ActionBuscarEdad(Action):
             consulta = f'buscar_edad(Producto,Categoria,Estado,Precio,Tamanio,Color,Marca,Edad,"{edad}")'
             response = hacer_consulta(edad, consulta)
             if response:
+                dispatcher.utter_message(text=f"Dicen que la edad no importa, pero si importa el estilo. Mira estos "
+                                              f"productos para {edad} que tenemos para ti")
                 for item in response:
                     dispatcher.utter_message(text=item)
             else:
-                dispatcher.utter_message(text=f"No tenemos productos de la edad '{edad}' en nuestra "
+                dispatcher.utter_message(text=f"No tenemos productos de la edad {edad} en nuestra "
                                               f"base de datos")
         else:
             dispatcher.utter_message(text="No encontramos la edad que desea buscar en nuestra base de datos")
@@ -242,10 +251,11 @@ class ActionBuscarEstado(Action):
             consulta = f'buscar_estado(Producto,Categoria,Estado,Precio,Tamanio,Color,Marca,Edad,"{estado}")'
             response = hacer_consulta(estado, consulta)
             if response:
+                dispatcher.utter_message(text=f"Aqui van los productos {estado}s que mas se venden en nuestra tienda")
                 for item in response:
                     dispatcher.utter_message(text=item)
             else:
-                dispatcher.utter_message(text=f"No tenemos productos '{estado}'s en nuestra "
+                dispatcher.utter_message(text=f"No tenemos productos {estado}s en nuestra "
                                               f"base de datos")
         else:
             dispatcher.utter_message(text="No encontramos productos en el estado que desea buscar en nuestra base de "
@@ -270,10 +280,12 @@ class ActionBuscarTamanio(Action):
             consulta = f'buscar_tamanio(Producto,Categoria,Estado,Precio,Tamanio,Color,Marca,Edad,"{tamanio}")'
             response = hacer_consulta(tamanio, consulta)
             if response:
+                dispatcher.utter_message(text=f"Problemas con el tamaño? Mira estos productos {tamanio}s que "
+                                              f"tenemos para ti")
                 for item in response:
                     dispatcher.utter_message(text=item)
             else:
-                dispatcher.utter_message(text=f"No tenemos productos del tamaño '{tamanio}' en nuestra "
+                dispatcher.utter_message(text=f"No tenemos productos del tamaño {tamanio} en nuestra "
                                               f"base de datos")
         else:
             dispatcher.utter_message(text="No encontramos productos del tamaño que desea buscar en nuestra base de "

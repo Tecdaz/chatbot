@@ -42,8 +42,8 @@ stories:
     - action: utter_saludar
     - intent: comprar_producto
     - action: action_preguntar_por_mas
-    - intent: afirmacion
-    - action: utter_comprar
+    - intent: negacion
+    - action: utter_preguntar_por_otra_consulta
 
 - story: comprar categoria
   steps:

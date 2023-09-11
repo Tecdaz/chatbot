@@ -4,6 +4,9 @@ entities:
 - producto
 - categoria
 - color
+- edad
+- tamanio
+- estado
 slots:
   nombre_producto:
     type: text
@@ -37,34 +40,23 @@ slots:
     - type: from_text
       intent: buscar_precio
   opcion_edad:
-    type: categorical
+    type: text
     influence_conversation: false
-    values:
-    - niño
-    - jovenes
-    - adulto
     mappings:
-    - type: from_text
-      intent: buscar_edad
+    - type: from_entity
+      entity: edad
   opcion_tamanio:
-    type: categorical
+    type: text
     influence_conversation: false
-    values:
-    - pequeño
-    - mediano
-    - grande
     mappings:
-    - type: from_text
-      intent: buscar_tamanio
+    - type: from_entity
+      entity: tamanio
   opcion_usado:
-    type: categorical
+    type: text
     influence_conversation: false
-    values:
-    - nuevo
-    - usado
     mappings:
-    - type: from_text
-      intent: buscar_estado
+    - type: from_entity
+      entity: estado
 intents:
 - afirmacion
 - alegre

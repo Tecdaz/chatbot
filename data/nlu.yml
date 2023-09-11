@@ -171,7 +171,7 @@ nlu:
     - Quiero explorar la gama de productos de [samsung](marca) aquí.
     - [honda](marca) es mi marca favorita, ¿tienen productos de ellos?
     - [hp](marca)
-    - quiero comprar algo de la marca [adidas][{"entity": "marca"}, {"entity": "marca"}]
+    - quiero comprar algo de la marca [adidas](marca)
 - intent: buscar_precio
   examples: |
     - Estoy buscando productos, pero tengo un límite de precio de [30000].
@@ -190,19 +190,19 @@ nlu:
     - Estoy buscando productos de [niño](edad).
     - Quiero ver lo que tienen de [adulto](edad).
     - Necesito encontrar artículos de [jovenes](edad).
-    - [niño]
+    - [niño](edad)
 - intent: buscar_estado
   examples: |
-    - Estoy buscando productos [nuevo].
-    - Quiero ver lo que tienen [usado].
-    - Necesito encontrar artículos [usado].
-    - [nuevo]
+    - Estoy buscando productos [nuevo](estado).
+    - Quiero ver lo que tienen [usado](estado).
+    - Necesito encontrar artículos [usado](estado).
+    - [nuevo](estado)
 - intent: buscar_tamanio
   examples: |
-    - Estoy buscando productos [pequeño].
-    - Quiero ver lo que tienen [mediano].
-    - Necesito encontrar artículos [grande].
-    - tamaño [pequeño]
+    - Estoy buscando productos [pequeño](tamanio).
+    - Quiero ver lo que tienen [mediano](tamanio).
+    - Necesito encontrar artículos [grande](tamanio).
+    - tamaño [pequeño](tamanio)
 - intent: iniciar_bot
   examples: |
     - /start
