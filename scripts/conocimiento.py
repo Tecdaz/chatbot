@@ -9,17 +9,13 @@ def productos():
 	f.write('- lookup: producto\n')
 	f.write('  examples: |\n')
 
-	prolog = open('../prolog/conocimiento.pl', 'w', encoding='utf-8')
-	prolog.write('%% Productos\n')
 	with(open('../data/productos.csv', 'r')) as csv_file:
 		reader = csv.DictReader(csv_file)
 		for row in reader:
 			if not ((row['nombre'] == '') or ('otros' in row['nombre'])):
 				f.write(f'    - {row["nombre"]}\n')
-				prolog.write(f'producto("{row["nombre"]}").\n')
 
 	f.close()
-	prolog.close()
 
 
 def categorias():
@@ -29,8 +25,6 @@ def categorias():
 	f.write('- lookup: categoria\n')
 	f.write('  examples: |\n')
 
-	prolog = open('../prolog/conocimiento.pl', 'a', encoding='utf-8')
-	prolog.write('%% Categorias\n')
 	categorias = set()
 	with(open('../data/productos.csv', 'r')) as csv_file:
 		reader = csv.DictReader(csv_file)
@@ -41,10 +35,8 @@ def categorias():
 
 	for categoria in categorias:
 		f.write(f'    - {categoria}\n')
-		prolog.write(f'categoria("{categoria}").\n')
 
 	f.close()
-	prolog.close()
 
 
 def marcas():
@@ -54,15 +46,10 @@ def marcas():
 	f.write('- lookup: marca\n')
 	f.write('  examples: |\n')
 
-	prolog = open('../prolog/conocimiento.pl', 'a', encoding='utf-8')
-	prolog.write('%% Marcas\n')
-
 	for marca in MARCAS:
 		f.write(f'    - {normalize_text(marca)}\n')
-		prolog.write(f'marca("{normalize_text(marca)}").\n')
 
 	f.close()
-	prolog.close()
 
 
 def colores():
@@ -72,48 +59,12 @@ def colores():
 	f.write('- lookup: color\n')
 	f.write('  examples: |\n')
 
-	prolog = open('../prolog/conocimiento.pl', 'a', encoding='utf-8')
-	prolog.write('%% Colores\n')
-
 	for color in COLORES:
 		f.write(f'    - {normalize_text(color)}\n')
-		prolog.write(f'color("{normalize_text(color)}").\n')
 
 	f.close()
-	prolog.close()
 
 
-def tamanios():
-	prolog = open('../prolog/conocimiento.pl', 'a', encoding='utf-8')
-	prolog.write('%% Tamaños\n')
-
-	for tamanio in TAMANIOS:
-		prolog.write(f'tamanio("{normalize_text(tamanio)}").\n')
-
-	prolog.close()
-
-
-def edades():
-	prolog = open('../prolog/conocimiento.pl', 'a', encoding='utf-8')
-	prolog.write('%% Edades\n')
-
-	for edad in EDADES:
-		prolog.write(f'edad("{normalize_text(edad)}").\n')
-
-	prolog.close()
-
-
-def economico():
-	prolog = open('../prolog/conocimiento.pl', 'a', encoding='utf-8')
-	prolog.write('%% Economicos\n')
-
-	with open('../data/productos.csv', 'r', encoding='utf-8') as csv_file:
-		reader = csv.DictReader(csv_file)
-		for row in reader:
-			if row['economico'] == 'true':
-				prolog.write(f'economico("{row["nombre"]}").\n')
-
-	prolog.close()
 
 
 def precio():
