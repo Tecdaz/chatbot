@@ -2,13 +2,87 @@ version: "3.1"
 
 stories:
 
-- story: modo amable producto
+- story: comprar producto
   steps:
-  - intent: saludo
-  - action: utter_saludar
-  - intent: alegre
-  - action: utter_alegre
-  - intent: comprar_producto
-  - action: action_que_quiere_comprar
+    - intent: saludo
+    - action: utter_saludar
+    - intent: comprar_producto
+    - action: action_que_quiere_comprar
+    - action: action_preguntar_por_mas
+    - intent: afirmacion
+    - action: utter_comprar
 
+- story: comprar producto 3
+  steps:
+    - intent: saludo
+    - action: utter_saludar
+    - intent: comprar_producto
+    - action: action_que_quiere_comprar
+    - action: action_preguntar_por_mas
+    - intent: negacion
+    - action: utter_preguntar_por_otra_consulta
+    - intent: negacion
+    - action: utter_despedida
 
+- story: comprar producto 4
+  steps:
+    - intent: saludo
+    - action: utter_saludar
+    - intent: comprar_producto
+    - action: action_que_quiere_comprar
+    - action: action_preguntar_por_mas
+    - intent: negacion
+    - action: utter_preguntar_por_otra_consulta
+    - intent: afirmacion
+    - action: utter_comprar
+
+- story: comprar producto 2
+  steps:
+    - intent: saludo
+    - action: utter_saludar
+    - intent: comprar_producto
+    - action: action_preguntar_por_mas
+    - intent: afirmacion
+    - action: utter_comprar
+
+- story: comprar categoria
+  steps:
+    - intent: buscar_categoria
+    - action: action_buscar_categoria
+    - action: action_preguntar_por_mas
+
+- story: comprar marca
+  steps:
+    - intent: buscar_marca
+    - action: action_buscar_marca
+    - action: action_preguntar_por_mas
+
+- story: comprar color
+  steps:
+    - intent: buscar_color
+    - action: action_buscar_color
+    - action: action_preguntar_por_mas
+
+- story: comprar precio
+  steps:
+    - intent: buscar_precio
+    - action: action_buscar_precio
+    - action: action_preguntar_por_mas
+
+- story: comprar edad
+  steps:
+    - intent: buscar_edad
+    - action: action_buscar_edad
+    - action: action_preguntar_por_mas
+
+- story: comprar estado
+  steps:
+    - intent: buscar_estado
+    - action: action_buscar_estado
+    - action: action_preguntar_por_mas
+
+- story: comprar tamanio
+  steps:
+    - intent: buscar_tamanio
+    - action: action_buscar_tamanio
+    - action: action_preguntar_por_mas

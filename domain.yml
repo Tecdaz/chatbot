@@ -1,121 +1,120 @@
-version: "3.1"
-
+version: '3.1'
 entities:
-  - producto
-  - categoria
-  - color
-  - marca
-
+- marca
+- producto
+- categoria
+- color
 slots:
   nombre_producto:
     type: text
     influence_conversation: false
     mappings:
-      - type: from_entity
-        entity: producto
-
+    - type: from_entity
+      entity: producto
   nombre_categoria:
     type: text
     influence_conversation: false
     mappings:
-      - type: from_entity
-        entity: categoria
-
+    - type: from_entity
+      entity: categoria
   nombre_color:
     type: text
     influence_conversation: false
     mappings:
-      - type: from_entity
-        entity: color
-
+    - type: from_entity
+      entity: color
   nombre_marca:
     type: text
     influence_conversation: false
     mappings:
-      - type: from_entity
-        entity: marca
-
+    - type: from_entity
+      entity: marca
+  precio:
+    type: float
+    min_value: 0
+    max_value: 1000000
+    mappings:
+    - type: from_text
+      intent: buscar_precio
   opcion_edad:
     type: categorical
     influence_conversation: false
     values:
-      - niño
-      - jovenes
-      - adulto
+    - niño
+    - jovenes
+    - adulto
     mappings:
-      - type: from_text
-
+    - type: from_text
+      intent: buscar_edad
   opcion_tamanio:
     type: categorical
     influence_conversation: false
     values:
-      - pequeño
-      - mediano
-      - grande
+    - pequeño
+    - mediano
+    - grande
     mappings:
-      - type: from_text
-
+    - type: from_text
+      intent: buscar_tamanio
   opcion_usado:
     type: categorical
     influence_conversation: false
     values:
-      - nuevo
-      - usado
+    - nuevo
+    - usado
     mappings:
-      - type: from_text
-
-  valor_precio:
-    type: float
-    influence_conversation: false
-    initial_value: 100000
-    mappings:
-      - type: from_text
-
+    - type: from_text
+      intent: buscar_estado
 intents:
-  - saludo
-  - despedida
-  - afirmacion
-  - negacion
-  - alegre
-  - triste
-  - bot_challenge
-  - comprar_producto
-  - buscar_categoria
-  - buscar_color
-  - buscar_marca
-  - buscar_precio
-  - buscar_edad
-  - buscar_estado
-  - buscar_tamanio
-  - buscar_producto
-  - iniciar_bot
-
+- afirmacion
+- alegre
+- bot_challenge
+- buscar_categoria
+- buscar_color
+- buscar_edad
+- buscar_estado
+- buscar_marca
+- buscar_precio
+- buscar_tamanio
+- comprar_producto
+- despedida
+- iniciar_bot
+- negacion
+- nueva_busqueda
+- saludo
+- triste
 responses:
-    utter_saludar:
-    - text: "Hola, ¿en que puedo ayudarte?"
-    - text: "Hola, ¿que tal?, ¿en que puedo ayudarte?"
-    - text: "Hola, estoy para ayudarte en tu proceso de compra. ¿Que deseas comprar?"
-
-    utter_despedida:
-    - text: "Hasta luego, fue un placer ayudarte"
-
-    utter_alegre:
-    - text: "Me alegra que estes bien"
-    utter_triste:
-    - text: "Espero que te sientas mejor pronto"
-    utter_iamabot:
-    - text: "Soy un bot, creado por el equipo de Rasa"
-    utter_comprar:
-    - text: "¿Que producto te gustaria comprar?"
-    utter_presentacion_bot:
-      - text: "Bienvenido al bot en telegram :)"
-
+  utter_saludar:
+  - text: Hola, ¿en que puedo ayudarte?
+  - text: Hola, ¿que tal?, ¿en que puedo ayudarte?
+  - text: Hola, estoy para ayudarte en tu proceso de compra. ¿Que deseas comprar?
+  utter_despedida:
+  - text: Hasta luego, fue un placer ayudarte
+  utter_alegre:
+  - text: Me alegra que estes bien
+  utter_triste:
+  - text: Espero que te sientas mejor pronto
+  utter_iamabot:
+  - text: Soy un bot, creado por el equipo de Rasa
+  utter_comprar:
+  - text: ¿Que producto te gustaria comprar?
+  utter_presentacion_bot:
+  - text: Bienvenido al bot en telegram :)
+  utter_preguntar_por_otra_consulta:
+  - text: ¿Desea buscar mas productos?
 actions:
-  - action_que_quiere_comprar
-  - action_mostrar_categorias_del_producto
-  - action_obtener_link
-
+- action_preguntar_por_mas
+- action_buscar_categoria
+- utter_saludar
+- utter_despedida
+- utter_preguntar_por_otra_consulta
+- action_buscar_precio
+- action_que_quiere_comprar
+- action_buscar_tamanio
+- action_buscar_estado
+- action_buscar_edad
+- action_buscar_color
+- action_buscar_marca
 session_config:
   session_expiration_time: 60
   carry_over_slots_to_new_session: true
-

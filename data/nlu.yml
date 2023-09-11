@@ -1,5 +1,4 @@
 version: "3.1"
-
 nlu:
 - intent: saludo
   examples: |
@@ -18,7 +17,6 @@ nlu:
     - que tal te va
     - que tal va todo
     - que hay de nuevo
-
 - intent: despedida
   examples: |
     - adios
@@ -35,10 +33,6 @@ nlu:
     - chau
     - bye
     - bye bye
-    - hasta pronto
-    - hasta la proxima
-    - hasta mañana
-
 - intent: afirmacion
   examples: |
     - si
@@ -53,7 +47,6 @@ nlu:
     - claro que si, por supuesto que si
     - por supuesto que si, claro
     - por supuesto que si, claro que si
-
 - intent: negacion
   examples: |
     - no
@@ -62,7 +55,13 @@ nlu:
     - no, gracias por la oferta
     - no, gracias por la oferta pero no
     - no, gracias por la oferta pero no, gracias
-
+- intent: nueva_busqueda
+  examples: |
+    - quiero buscar otra cosa
+    - quiero buscar un nuevo producto
+    - quiero otra cosa
+    - tengo otra cosa en mente
+    - quiero buscar otra categoria
 - intent: alegre
   examples: |
     - estoy muy bien
@@ -81,7 +80,6 @@ nlu:
     - fabuloso
     - estupendo
     - estupendo, gracias
-    
 - intent: triste
   examples: |
     - estoy triste
@@ -96,7 +94,6 @@ nlu:
     - no estoy muy bien
     - estoy mal
     - estoy muy mal
-
 - intent: bot_challenge
   examples: |
     - eres un bot?
@@ -112,7 +109,6 @@ nlu:
     - eres un ente vivo?
     - eres un ente inteligente?
     - eres un ente inteligente vivo?
-
 - intent: comprar_producto
   examples: |
     - quiero comprar un [bolso](producto)
@@ -132,8 +128,8 @@ nlu:
     - ¿Cuánto cuesta [toros](producto) y cómo lo compro?
     - Quiero agregar [plantadoras manuales](producto) a mi carrito.
     - ¿Dónde puedo encontrar información sobre la compra de [pastas](producto)?
-
-
+    - [remeras](producto)
+    - quiero comprar [calentadores][{"entity": "producto"}, {"entity": "producto"}]
 - intent: buscar_categoria
   examples: |
     - quiero ver [accesorios de auto y camioneta](categoria)
@@ -149,22 +145,18 @@ nlu:
     - ¿Cómo accedo a la categoría de [impresión](categoria)?
     - Necesito ver lo que tienen en [gatos](categoria).
     - ¿Dónde puedo encontrar [juegos de plaza y aire libre](categoria) en esta página?
-    
-    
-
 - intent: buscar_color
   examples: |
-   - Estoy buscando productos de color [rojo](color).
-   - Necesito encontrar artículos en [verde](color).
-   - ¿Tienen productos disponibles en color [negro](color)?
-   - Quisiera ver opciones en [violeta](color).
-   - Me gustaría filtrar por color [negro](color).
-   - ¿Puedo buscar productos por tonalidades de [gris](color)?
-   - Deseo ver artículos en la gama de [amarillo](color).
-   - ¿Tienen variedad de productos en color [blanco](color)?
-   - Estoy interesado en ver lo que tienen en color [verde](color).
-   - ¿Cómo puedo encontrar productos en color [naranja](color)?
-
+    - Estoy buscando productos de color [rojo](color).
+    - Necesito encontrar artículos en [verde](color).
+    - ¿Tienen productos disponibles en color [negro](color)?
+    - Quisiera ver opciones en [violeta](color).
+    - Me gustaría filtrar por color [negro](color).
+    - ¿Puedo buscar productos por tonalidades de [gris](color)?
+    - Deseo ver artículos en la gama de [amarillo](color).
+    - ¿Tienen variedad de productos en color [blanco](color)?
+    - Estoy interesado en ver lo que tienen en color [verde](color).
+    - ¿Cómo puedo encontrar productos en color [naranja](color)?
 - intent: buscar_marca
   examples: |
     - Estoy buscando productos de la marca [zara](marca).
@@ -179,41 +171,38 @@ nlu:
     - Quiero explorar la gama de productos de [samsung](marca) aquí.
     - [honda](marca) es mi marca favorita, ¿tienen productos de ellos?
     - [hp](marca)
-
+    - quiero comprar algo de la marca [adidas][{"entity": "marca"}, {"entity": "marca"}]
 - intent: buscar_precio
   examples: |
-   - Estoy buscando productos, pero tengo un límite de precio de [30000].
-   - Necesito encontrar artículos dentro de un rango de precio de [50000].
-   - ¿Puedes mostrarme opciones que no superen los [60000]?
-   - Quiero ver productos que se ajusten a mi presupuesto de [70000].
-   - Estoy interesado en encontrar ofertas por debajo de [80000].
-   - Solo quiero ver productos que estén dentro de mi presupuesto de [90000].
-   - ¿Puedes filtrar los resultados según un límite de precio de [10000]?
-   - Estoy buscando artículos, pero mi límite es de [100000].
-   - ¿Tienes opciones que no excedan [40000]?
-   - Quiero ver productos que estén en mi rango de precio de [20000].
-
+    - Estoy buscando productos, pero tengo un límite de precio de [30000].
+    - Necesito encontrar artículos dentro de un rango de precio de [50000].
+    - ¿Puedes mostrarme opciones que no superen los [60000]?
+    - Quiero ver productos que se ajusten a mi presupuesto de [70000].
+    - Estoy interesado en encontrar ofertas por debajo de [80000].
+    - Solo quiero ver productos que estén dentro de mi presupuesto de [90000].
+    - ¿Puedes filtrar los resultados según un límite de precio de [10000]?
+    - Estoy buscando artículos, pero mi límite es de [100000].
+    - ¿Tienes opciones que no excedan [40000]?
+    - Quiero ver productos que estén en mi rango de precio de [20000].
+    - estoy buscando articulos, pero mi limite es de 30000
 - intent: buscar_edad
   examples: |
     - Estoy buscando productos de [niño](edad).
     - Quiero ver lo que tienen de [adulto](edad).
     - Necesito encontrar artículos de [jovenes](edad).
     - [niño]
-
 - intent: buscar_estado
   examples: |
     - Estoy buscando productos [nuevo].
     - Quiero ver lo que tienen [usado].
     - Necesito encontrar artículos [usado].
     - [nuevo]
-
 - intent: buscar_tamanio
   examples: |
     - Estoy buscando productos [pequeño].
     - Quiero ver lo que tienen [mediano].
     - Necesito encontrar artículos [grande].
     - tamaño [pequeño]
-
 - intent: iniciar_bot
   examples: |
     - /start
