@@ -153,7 +153,7 @@ curso("Diseño de compiladores 1", 4, 2).
 curso("Ingenieria de software", 5, 1).
 
 
-
+%Imprime una lista
 imprimir_lista([]).
 imprimir_lista([C|Cola]):-
     write(C), nl,
@@ -161,16 +161,23 @@ imprimir_lista([C|Cola]):-
 
 %Inciso 1.
 materias_de(N):-
+
+    %Verifica que el curso exista
+    N > 0,
+    N < 6,
+
     write('Las materias del curso: '), write(N), nl,
     findall(Materia, curso(Materia,N,_), Resultado),
     imprimir_lista(Resultado).
 
 
 %Inciso 2.
+%Verifica que una lista tenga un solo elemento
 lista_vacia([]).
 lista_con_un_elemento([_|R]):- 
     lista_vacia(R).
 
+%Verifica que una materia tenga una sola correlativa
 verificar(Codigo):-
     findall(Correlativa, correlativa(Codigo,Correlativa), Correlativas),
     lista_con_un_elemento(Correlativas),
@@ -181,6 +188,7 @@ verificar(Codigo):-
 
 correlativas_codigo([]).
 correlativas_codigo([C|R]):-
+    %Si la materia no tiene una correlativa el sigue recorriendo la lista
     (verificar(C);true),
     correlativas_codigo(R).
     
@@ -189,6 +197,8 @@ materias_con_una_correlativa:-
     correlativas_codigo(Codigos).
 
 %Inciso 3
+
+%Posibles casos al escribir el separador de materias
 imprimir_correlativa([]).
 imprimir_correlativa([C|[]]):-
     codigo_materia(Materia,C),
@@ -205,6 +215,7 @@ imprimir_correlativa([C|R]):-
     write(Materia), write(', '),
     imprimir_correlativa(R).
 
+%Posibles casos dependiendo del numero de correlativas
 imprimir_correlativas([], []):-
     write(' Sin correlativas.'),
     imprimir_correlativa([]).
