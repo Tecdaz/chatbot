@@ -51,7 +51,7 @@ def obtener_productos():
                 soup = BeautifulSoup(response.content, 'html.parser')
                 nombre_producto = soup.find('h1', class_="ui-pdp-title")
                 contador += 1
-                print('retry: nombre_producto ',contador, ' Exitos: ', exitos)
+                print('retry: nombre_producto ', contador, ' Exitos: ', exitos)
 
             nombre_producto = nombre_producto.text
             precio_producto = soup.find(
@@ -62,7 +62,7 @@ def obtener_productos():
                 soup = BeautifulSoup(response.content, 'html.parser')
                 precio_producto = soup.find(
                     'span', class_="andes-money-amount__fraction")
-                contador+=1
+                contador += 1
                 print('retry: precio_producto ', contador, ' Exitos: ', exitos)
 
             precio_producto = precio_producto.text
@@ -70,13 +70,16 @@ def obtener_productos():
                 'tbody', class_="andes-table__body")
 
             contador = 0
-            while caracteristicas_tabla is None:
+            while (caracteristicas_tabla is None) and (contador < 100):
                 response = requests.get(link_producto)
                 soup = BeautifulSoup(response.content, 'html.parser')
                 caracteristicas_tabla = soup.find(
                     'tbody', class_="andes-table__body")
                 contador += 1
-                print('retry: caracteristicas_tabla ', contador, ' Exitos: ', exitos)
+                print('retry: caracteristicas_tabla , nombre: ',
+                      nombre_producto, " ", contador, ' Exitos: ', exitos)
+            if contador == 100:
+                continue
             nombres = caracteristicas_tabla.find_all('div')
             nombres = [valor.text for valor in nombres]
             valores = caracteristicas_tabla.find_all('span')
