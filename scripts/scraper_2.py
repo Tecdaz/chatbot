@@ -21,7 +21,7 @@ def obtener_productos():
 
     exitos = 0
 
-    writer = csv.DictWriter(db, delimiter='|', fieldnames=columns)
+    writer = csv.DictWriter(db, delimiter=",", fieldnames=columns)
     for link in links_categorias:
         response = requests.get(link)
         while response.status_code != 200:
